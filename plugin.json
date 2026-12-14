@@ -1,6 +1,6 @@
 {
   "name": "prd-writer",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Write product requirement documents, user stories and acceptance criteria grounded in the existing product.",
   "author": {
     "name": "Aotus"
